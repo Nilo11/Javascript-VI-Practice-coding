@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Maximum Value Finder</h2>
+  <p id="display"></p>
+
+  <script>
+    function getMaxValue(arr) {
+      // Math.max finds the highest number among arguments
+      return Math.max(...arr); 
+    }
+
+    const data = [10, 50, 5, 100, 2];
+    const max = getMaxValue(data);
+
+    document.getElementById("display").innerText = "The maximum value is: " + max;
+  </script>
+</body>
+</html>

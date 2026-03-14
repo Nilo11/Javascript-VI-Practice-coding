@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Target Value Counter</h2>
+  <p id="display"></p>
+
+  <script>
+    function countTarget(arr, target) {
+      // Use filter to find all instances, then return the length
+      const matches = arr.filter(value => value === target);
+      return matches.length;
+    }
+
+    const numbers = [10, 5, 10, 20, 10, 30];
+    const targetValue = 10;
+    
+    const count = countTarget(numbers, targetValue);
+
+    document.getElementById("display").innerText = 
+      `The number ${targetValue} appears ${count} times.`;
+  </script>
+</body>
+</html>

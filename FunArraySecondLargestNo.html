@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Second Largest Element</h2>
+  <p id="result"></p>
+
+  <script>
+    function findSecondLargest(arr) {
+      // Remove duplicates and sort descending
+      const uniqueItems = [...new Set(arr)].sort((a, b) => b - a);
+      
+      return uniqueItems.length >= 2 
+        ? "The second largest is: " + uniqueItems[1] 
+        : "Array is too small";
+    }
+
+    const data = [45, 12, 89, 89, 34, 7];
+    document.getElementById("result").innerText = findSecondLargest(data);
+  </script>
+</body>
+</html>

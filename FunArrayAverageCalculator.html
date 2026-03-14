@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Average Calculator</h2>
+  <p id="result"></p>
+
+  <script>
+    function getAverage(arr) {
+      if (arr.length === 0) return "Empty array";
+      
+      const total = arr.reduce((acc, val) => acc + val, 0);
+      return total / arr.length;
+    }
+
+    const data = [85, 90, 78, 92, 88];
+    const avg = getAverage(data);
+
+    document.getElementById("result").innerText = 
+      "The average of [" + data + "] is: " + avg;
+  </script>
+</body>
+</html>

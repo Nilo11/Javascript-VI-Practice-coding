@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Smallest Element in Array</title>
+</head>
+<body>
+    <h1>Find the Smallest Element in an Array</h1>
+    <p>The original array is: <span id="originalArray">[14, 58, 20, 77, 4, 66, 82]</span></p>
+    <p>The smallest element is: <span id="smallestElement"></span></p>
+
+    <script>
+        // Function to find the smallest element in an array
+        function findSmallestElement(arr) {
+            if (arr.length === 0) {
+                return "Array is empty";
+            }
+            // Use the Math.min function with the spread operator
+            return Math.min(...arr);
+        }
+
+        // The array to be passed to the function
+        const numbers = [14, 58, 20, 77, 4, 66, 82];
+
+        // Call the function and store the result
+        const smallest = findSmallestElement(numbers);
+
+        // Display the result in the HTML
+        document.getElementById("smallestElement").textContent = smallest;
+    </script>
+</body>
+</html>

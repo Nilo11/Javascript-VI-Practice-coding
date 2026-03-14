@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Remove Duplicates In-Place</h2>
+  <p id="before"></p>
+  <p id="after"></p>
+
+  <script>
+    function cleanArray(arr) {
+      if (arr.length === 0) return;
+
+      let i = 0;
+      for (let j = 1; j < arr.length; j++) {
+        if (arr[j] !== arr[i]) {
+          i++;
+          arr[i] = arr[j];
+        }
+      }
+      // This actually changes the original array's size
+      arr.length = i + 1;
+    }
+
+    const data = [10, 10, 20, 30, 30, 30, 40];
+    document.getElementById("before").innerText = "Before: " + [...data];
+
+    cleanArray(data);
+
+    document.getElementById("after").innerText = "After: " + data;
+  </script>
+</body>
+</html>

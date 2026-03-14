@@ -1,0 +1,21 @@
+html
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Even Numbers Filter</h2>
+  <p id="original"></p>
+  <p id="result"></p>
+
+  <script>
+    function filterEvenNumbers(arr) {
+      return arr.filter(num => num % 2 === 0);
+    }
+
+    const data = [12, 5, 8, 130, 44, 7, 2];
+    const evens = filterEvenNumbers(data);
+
+    document.getElementById("original").innerText = "Original: " + data;
+    document.getElementById("result").innerText = "Even Numbers: " + evens;
+  </script>
+</body>
+</html>

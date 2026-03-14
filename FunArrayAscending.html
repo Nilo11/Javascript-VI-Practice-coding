@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Is Array Ascending?</h2>
+  <p id="output"></p>
+
+  <script>
+    function checkAscending(arr) {
+      // i is the current index, arr[i-1] is the previous element
+      return arr.every((val, i) => i === 0 || val >= arr[i - 1]);
+    }
+
+    const testArray = [10, 20, 30, 40, 50];
+    const result = checkAscending(testArray);
+
+    document.getElementById("output").innerText = 
+      "Is [" + testArray + "] ascending? " + result;
+  </script>
+</body>
+</html>

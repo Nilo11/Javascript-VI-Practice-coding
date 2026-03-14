@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Sum of Array Elements</h2>
+  <div id="output"></div>
+
+  <script>
+    function getTotalSum(arr) {
+      // Use reduce to iterate and add each number to the total
+      return arr.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+    }
+
+    const myNumbers = [5, 10, 15, 20];
+    const total = getTotalSum(myNumbers);
+
+    // Displaying the result on the page
+    document.getElementById("output").innerText = "The total sum is: " + total;
+  </script>
+</body>
+</html>
